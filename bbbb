@@ -1,0 +1,181 @@
+<!-- <!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wedding Countdown</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="leaves">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<div class="container">
+
+    <h1>
+        COUNTDOWN TO <br>
+        OUR FOREVER
+    </h1>
+
+    <div class="countdown">
+
+        <div class="card">
+            <span id="days">00</span>
+            <p>DAYS</p>
+        </div>
+
+        <div class="card">
+            <span id="hours">00</span>
+            <p>HOURS</p>
+        </div>
+
+        <div class="card">
+            <span id="minutes">00</span>
+            <p>MINUTES</p>
+        </div>
+
+        <div class="card">
+            <span id="seconds">00</span>
+            <p>SECONDS</p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ibraheem & moneef - Wedding Invitation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Envelope Section -->
+    <div class="envelope-container" id="envelopeContainer">
+        <div class="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-body"></div>
+        </div>
+        <div class="invitation-card">
+            <div class="card-content">
+                <h1 class="couple-names">بنان</h1>
+                <p class="together-text">Together with their families</p>
+                <p class="wedding-date">Tuesday • September 1st 2026</p>
+                <p class="wedding-time">6:00 PM</p>
+            </div>
+        </div>
+        <p class="open-text">Open The Invitation</p>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content" id="mainContent">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="floral-decoration top-left"></div>
+            <div class="floral-decoration top-right"></div>
+            <div class="floral-decoration bottom-left"></div>
+            <div class="floral-decoration bottom-right"></div>
+            
+            <div class="hero-content">
+                <h1 class="hero-names">بنان</h1>
+                <p class="hero-subtitle">Together with their families</p>
+                <div class="hero-date">
+                    <p>Tuesday • September 1st 2026</p>
+                    <p>6:00 PM</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Countdown Section -->
+        <section class="countdown-section">
+            <h2 class="countdown-title">Countdown To Our Forever</h2>
+            <div class="countdown-container">
+                <div class="countdown-box">
+                    <span class="countdown-number" id="days">107</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-box">
+                    <span class="countdown-number" id="hours">21</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-box">
+                    <span class="countdown-number" id="minutes">58</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-box">
+                    <span class="countdown-number" id="seconds">05</span>
+                    <span class="countdown-label">Seconds</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Venue Section -->
+        <section class="venue-section">
+            <h2 class="section-title">Wedding Venue</h2>
+            <div class="venue-info">
+                <h3>bet leed park center</h3>
+                <p>beit leed ,palestine</p>
+            </div>
+            <div class="map-container">x
+                <iframe 
+                    src="https://maps.app.goo.gl/fywMDFxQWwXwPWjGA?g_st=ic" 
+                    width="100%" 
+                    height="300" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+            <a href="https://maps.app.goo.gl/fywMDFxQWwXwPWjGA?g_st=ic" target="_blank" class="map-link">Open in Maps</a>
+        </section>
+
+        <!-- Invitation Text Section -->
+        <section class="invitation-text-section">
+            <h2 class="invitation-title">Invitation</h2>
+            <div class="invitation-text">
+                <p>With hearts full of love and joy,</p>
+                <p>We invite you to celebrate our special day.</p>
+                <p>Your presence will make this beautiful occasion even more meaningful and unforgettable.</p>
+                <p>Join us for an elegant evening filled with love, laughter, happiness, and forever memories.</p>
+            </div>
+            <div class="couple-signature">
+                <p>abo saood & moneef</p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="instagram-link">
+                <a href="https://www.instagram.com/bnan_rashed?igsh=MWxyMzRwMzg3dzkxNg%3D%3D&utm_source=qr" target="_blank">
+                    <svg class="instagram-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    <span>@bnan_rashed</span>
+                </a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
